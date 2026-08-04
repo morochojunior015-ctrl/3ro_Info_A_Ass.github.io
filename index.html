@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Crab — Cocinando historias desde 1997</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="phonebar">
+      <a href="tel:0962962180"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg> <b>Samborondón:</b> 096-296-2180</a>
+      <a href="tel:0962962170"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg> <b>Urdesa:</b> 096-296-2170</a>
+      <a href="tel:045009905"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1z"/></svg> <b>Ágora XXI:</b> 04-500-9905</a>
+    </div>
+    <div class="navbar">
+      <a class="logo" data-page="inicio"><img src="https://redcrab.com.ec/wp-content/uploads/2024/07/logo-red-crab-tagline-color.svg" alt="Red Crab" referrerpolicy="no-referrer" /></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="navMenu">
+        <a data-page="inicio">INICIO</a>
+        <a data-page="menu">MENÚ RESTAURANTE</a>
+        <a data-page="locales">LOCALES</a>
+        <a data-page="contacto">CONTACTO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <div class="page active" id="page-inicio">
+      <section class="hero">
+        <video class="hero-media" autoplay muted loop playsinline poster="https://redcrab.com.ec/wp-content/uploads/2024/04/red-crab-urdesa-local.jpg">
+          <source src="hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-copy">
+          <img class="hero-slogan" src="https://redcrab.com.ec/wp-content/uploads/2020/06/cocinando-historias-slogan.png" alt="Cocinando historias desde 1997" referrerpolicy="no-referrer" />
+          <h1>Los mejores cangrejos de Guayaquil y<br /> gastronomía de mar</h1>
+        </div>
+      </section>
+      <section class="welcome">
+        <div>
+          <h3>BIENVENIDO A RED CRAB</h3>
+          <p>Somos un restaurante familiar que celebra los sabores de la costa ecuatoriana desde 1997. Nuestra propuesta culinaria une la tradición guayaquileña de comer cangrejos, con clásicos de la costa ecuatoriana y sabores del mundo – resaltando siempre la frescura y la calidad de los ingredientes.<br /><br />Esperamos que nuestros clientes vivan una experiencia gastronómica auténtica con texturas familiares, sabores reconfortantes, y recuerdos inolvidables.</p>
+        </div>
+      </section>
+      <section class="feature menu-feature">
+        <div>
+          <h3>MENÚ</h3>
+          <p>Nuestra carta es un paseo por los manglares de Guayaquil, un viaje a las playas que amamos, y sobretodo, un recordatorio de que la comida une corazones.</p>
+          <a class="outline-btn" data-page="menu">CONOCE MÁS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <img src="https://redcrab.com.ec/wp-content/uploads/2024/07/red-crab-menu-guayaquil-1024x1024.jpg" alt="Menú Red Crab" referrerpolicy="no-referrer" />
+      </section>
+      <section class="locations-preview">
+        <h3>LOCALES</h3>
+        <a class="outline-btn" data-page="locales">CONOCE MÁS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div>
+          <img src="https://redcrab.com.ec/wp-content/uploads/2024/04/red-crab-samborondon-local.jpg" alt="Red Crab Samborondón" referrerpolicy="no-referrer" />
+          <img src="https://redcrab.com.ec/wp-content/uploads/2024/04/red-crab-urdesa-local.jpg" alt="Red Crab Urdesa" referrerpolicy="no-referrer" />
+          <img src="https://redcrab.com.ec/wp-content/uploads/2024/04/red-crab-agora-local.jpg" alt="Red Crab Ágora XXI" referrerpolicy="no-referrer" />
+        </div>
+      </section>
+    </div>
+
+    <!-- MENÚ RESTAURANTE -->
+    <div class="page" id="page-menu">
+      <div class="menu-title">
+        <b>NUESTRA CARTA</b>
+        <h1>Menú Red Crab</h1>
+      </div>
+      <div class="menu-gallery" id="menuGallery"></div>
+    </div>
+
+    <!-- LOCALES -->
+    <div class="page" id="page-locales">
+      <section class="locales-page">
+        <h1>Conoce nuestros locales</h1>
+        <div class="location-grid" id="locationGrid"></div>
+      </section>
+    </div>
+
+    <!-- CONTACTO -->
+    <div class="page" id="page-contacto">
+      <section class="contact-page">
+        <h1>Contáctanos</h1>
+        <div class="branch-grid" id="branchGrid"></div>
+        <div class="contact-lower">
+          <iframe title="Mapa Red Crab Urdesa" src="https://maps.google.com/maps?q=Red+Crab,+Av.+Victor+Emilio+Estrada+1205,+Guayaquil,+Ecuador&output=embed" loading="lazy"></iframe>
+          <form class="contact-form" id="contactForm">
+            <h2>Escríbenos</h2>
+            <p>Estamos listos para escucharte</p>
+            <div>
+              <input required aria-label="Nombre" placeholder="Nombre" />
+              <input required type="email" aria-label="Correo" placeholder="Correo" />
+            </div>
+            <input required aria-label="Asunto" placeholder="Asunto" />
+            <textarea required aria-label="Requerimiento" placeholder="Escribe tu requerimiento"></textarea>
+            <button type="submit">Enviar</button>
+            <span class="sent" id="sentMsg" style="display:none">Tu mensaje fue enviado correctamente.</span>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- PRIVACIDAD -->
+    <div class="page" id="page-privacidad">
+      <div class="legal-page" id="legal"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <a class="logo" data-page="inicio"><img src="https://redcrab.com.ec/wp-content/uploads/2024/07/logo-red-crab-tagline-color.svg" alt="Red Crab" referrerpolicy="no-referrer" /></a>
+      <div>
+        <h4>NAVEGA</h4>
+        <a data-page="menu">Menú</a>
+        <a data-page="contacto">Contacto</a>
+        <a data-page="locales">Locales</a>
+      </div>
+      <div>
+        <h4>SÍGUENOS</h4>
+        <div class="social">
+          <a href="https://www.instagram.com/redcrabec/" target="_blank" rel="noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.3-8.2a1.1 1.1 0 11-2.2 0 1.1 1.1 0 012.2 0z"/></svg></a>
+          <a href="https://www.facebook.com/redcrabec/" target="_blank" rel="noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.3v8h3.9z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a data-page="privacidad">Términos y condiciones</a>
+      <a data-page="privacidad">Política de privacidad</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
